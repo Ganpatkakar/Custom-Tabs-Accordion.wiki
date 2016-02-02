@@ -2,8 +2,7 @@
 <html>
 	<head>
 		<title>Javascript Tabs Accorion</title>
-		<link href="styletabs.css" rel="stylesheet" />
-
+		<link href="style.css" rel="stylesheet" />
 		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
 		<script src="scritptabs.js"></script>
 	</head>
